@@ -85,10 +85,10 @@
     {
       "name": "한국도로공사",
       "wins": 6,
-      "losses": 1,
+      "losses": 2,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 3,
+      "setRate": 2,
       "rank": 2,
       "points": 18
     },
@@ -134,13 +134,13 @@
     },
     {
       "name": "SOOP",
-      "wins": 0,
+      "wins": 1,
       "losses": 7,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.286,
+      "setRate": 0.429,
       "rank": 7,
-      "points": 1
+      "points": 4
     }
   ],
   "recentMatches": [
