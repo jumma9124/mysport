@@ -103,13 +103,23 @@
       "points": 15
     },
     {
-      "name": "현대건설",
+      "name": "흥국생명",
       "wins": 3,
-      "losses": 4,
+      "losses": 5,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.714,
+      "setRate": 0.688,
       "rank": 4,
+      "points": 9
+    },
+    {
+      "name": "현대건설",
+      "wins": 3,
+      "losses": 5,
+      "setWins": 0,
+      "setLosses": 0,
+      "setRate": 0.647,
+      "rank": 5,
       "points": 9
     },
     {
@@ -119,18 +129,8 @@
       "setWins": 0,
       "setLosses": 0,
       "setRate": 0.625,
-      "rank": 5,
-      "points": 8
-    },
-    {
-      "name": "흥국생명",
-      "wins": 2,
-      "losses": 5,
-      "setWins": 0,
-      "setLosses": 0,
-      "setRate": 0.533,
       "rank": 6,
-      "points": 6
+      "points": 8
     },
     {
       "name": "SOOP",
@@ -170,9 +170,9 @@
     }
   ],
   "upcomingMatch": {
-    "date": "2026-12-02",
-    "time": "19:00",
-    "opponent": "OK저축은행",
+    "date": "2026-12-06",
+    "time": "14:00",
+    "opponent": "대한항공",
     "venue": "천안유관순체육관"
   }
 }
