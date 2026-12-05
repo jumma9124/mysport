@@ -114,21 +114,21 @@
     },
     {
       "name": "현대건설",
-      "wins": 3,
+      "wins": 4,
       "losses": 5,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.647,
+      "setRate": 0.824,
       "rank": 5,
-      "points": 9
+      "points": 12
     },
     {
       "name": "정관장",
       "wins": 3,
-      "losses": 5,
+      "losses": 6,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.579,
+      "setRate": 0.5,
       "rank": 6,
       "points": 8
     },
