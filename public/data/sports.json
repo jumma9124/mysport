@@ -10,6 +10,14 @@
     },
     "recentMatches": [
       {
+        "date": "2026-12-06",
+        "opponent": "대한항공",
+        "venue": "천안유관순체육관",
+        "result": "win",
+        "score": "3-0",
+        "sets": []
+      },
+      {
         "date": "2026-12-02",
         "opponent": "OK저축은행",
         "venue": "천안유관순체육관",
@@ -24,21 +32,13 @@
         "result": "loss",
         "score": "2-3",
         "sets": []
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "한국전력",
-        "venue": "천안유관순체육관",
-        "result": "win",
-        "score": "3-2",
-        "sets": []
       }
     ],
     "upcomingMatch": {
-      "date": "2026-12-06",
-      "time": "14:00",
-      "opponent": "대한항공",
-      "venue": "천안유관순체육관"
+      "date": "2026-12-11",
+      "time": "19:00",
+      "opponent": "KB손해보험",
+      "venue": "원정"
     }
   },
   "baseball": {
