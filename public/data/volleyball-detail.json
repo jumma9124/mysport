@@ -94,23 +94,13 @@
     },
     {
       "name": "IBK기업은행",
-      "wins": 5,
+      "wins": 6,
       "losses": 4,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 1.357,
+      "setRate": 1.467,
       "rank": 3,
-      "points": 16
-    },
-    {
-      "name": "흥국생명",
-      "wins": 4,
-      "losses": 5,
-      "setWins": 0,
-      "setLosses": 0,
-      "setRate": 0.875,
-      "rank": 4,
-      "points": 12
+      "points": 19
     },
     {
       "name": "현대건설",
@@ -119,6 +109,16 @@
       "setWins": 0,
       "setLosses": 0,
       "setRate": 0.824,
+      "rank": 4,
+      "points": 12
+    },
+    {
+      "name": "흥국생명",
+      "wins": 4,
+      "losses": 6,
+      "setWins": 0,
+      "setLosses": 0,
+      "setRate": 0.789,
       "rank": 5,
       "points": 12
     },
