@@ -75,10 +75,10 @@
     {
       "name": "GS칼텍스",
       "wins": 8,
-      "losses": 1,
+      "losses": 2,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 3.125,
+      "setRate": 2.273,
       "rank": 1,
       "points": 23
     },
@@ -104,13 +104,13 @@
     },
     {
       "name": "현대건설",
-      "wins": 4,
+      "wins": 5,
       "losses": 5,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.824,
+      "setRate": 1,
       "rank": 4,
-      "points": 12
+      "points": 15
     },
     {
       "name": "흥국생명",
@@ -170,9 +170,9 @@
     }
   ],
   "upcomingMatch": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "time": "19:00",
-    "opponent": "KB손해보험",
-    "venue": "원정"
+    "opponent": "우리카드",
+    "venue": "천안유관순체육관"
   }
 }
