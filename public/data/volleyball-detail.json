@@ -85,12 +85,12 @@
     {
       "name": "한국도로공사",
       "wins": 7,
-      "losses": 3,
+      "losses": 4,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 1.692,
+      "setRate": 1.5,
       "rank": 2,
-      "points": 21
+      "points": 22
     },
     {
       "name": "IBK기업은행",
@@ -114,13 +114,13 @@
     },
     {
       "name": "흥국생명",
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.789,
+      "setRate": 0.857,
       "rank": 5,
-      "points": 12
+      "points": 14
     },
     {
       "name": "정관장",
@@ -145,6 +145,14 @@
   ],
   "recentMatches": [
     {
+      "date": "2026-12-11",
+      "opponent": "KB손해보험",
+      "venue": "천안유관순체육관",
+      "result": "win",
+      "score": "3-1",
+      "sets": []
+    },
+    {
       "date": "2026-12-06",
       "opponent": "대한항공",
       "venue": "천안유관순체육관",
@@ -158,14 +166,6 @@
       "venue": "천안유관순체육관",
       "result": "win",
       "score": "3-2",
-      "sets": []
-    },
-    {
-      "date": "2026-11-29",
-      "opponent": "삼성화재",
-      "venue": "천안유관순체육관",
-      "result": "loss",
-      "score": "2-3",
       "sets": []
     }
   ],
