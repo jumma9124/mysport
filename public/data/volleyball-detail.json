@@ -75,10 +75,10 @@
     {
       "name": "GS칼텍스",
       "wins": 8,
-      "losses": 2,
+      "losses": 3,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 2.273,
+      "setRate": 1.857,
       "rank": 1,
       "points": 23
     },
@@ -124,13 +124,13 @@
     },
     {
       "name": "정관장",
-      "wins": 3,
+      "wins": 4,
       "losses": 7,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.48,
+      "setRate": 0.577,
       "rank": 6,
-      "points": 8
+      "points": 11
     },
     {
       "name": "SOOP",
