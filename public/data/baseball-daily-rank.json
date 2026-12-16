@@ -1033,10 +1033,14 @@
     {
       "date": "2026-12-15",
       "rank": 9
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 9
     }
   ],
   "bestRank": 1,
   "worstRank": 9,
   "currentRank": 9,
-  "lastUpdated": "2026-12-15T20:01:26.891Z"
+  "lastUpdated": "2026-12-16T12:05:53.302Z"
 }
