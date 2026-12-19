@@ -73,13 +73,23 @@
   ],
   "leagueStandingsWomen": [
     {
+      "name": "한국도로공사",
+      "wins": 9,
+      "losses": 4,
+      "setWins": 0,
+      "setLosses": 0,
+      "setRate": 1.579,
+      "rank": 1,
+      "points": 27
+    },
+    {
       "name": "GS칼텍스",
       "wins": 9,
       "losses": 3,
       "setWins": 0,
       "setLosses": 0,
       "setRate": 2.071,
-      "rank": 1,
+      "rank": 2,
       "points": 26
     },
     {
@@ -89,16 +99,6 @@
       "setWins": 0,
       "setLosses": 0,
       "setRate": 1.75,
-      "rank": 2,
-      "points": 25
-    },
-    {
-      "name": "한국도로공사",
-      "wins": 8,
-      "losses": 4,
-      "setWins": 0,
-      "setLosses": 0,
-      "setRate": 1.588,
       "rank": 3,
       "points": 25
     },
@@ -115,12 +115,12 @@
     {
       "name": "흥국생명",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.792,
+      "setRate": 0.778,
       "rank": 5,
-      "points": 14
+      "points": 15
     },
     {
       "name": "정관장",
@@ -145,6 +145,14 @@
   ],
   "recentMatches": [
     {
+      "date": "2026-12-19",
+      "opponent": "KB손해보험",
+      "venue": "천안유관순체육관",
+      "result": "win",
+      "score": "3-1",
+      "sets": []
+    },
+    {
       "date": "2026-12-15",
       "opponent": "우리카드",
       "venue": "천안유관순체육관",
@@ -158,14 +166,6 @@
       "venue": "천안유관순체육관",
       "result": "win",
       "score": "3-1",
-      "sets": []
-    },
-    {
-      "date": "2026-12-06",
-      "opponent": "대한항공",
-      "venue": "천안유관순체육관",
-      "result": "win",
-      "score": "3-0",
       "sets": []
     }
   ],
