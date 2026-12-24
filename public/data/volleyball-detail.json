@@ -113,32 +113,32 @@
       "points": 18
     },
     {
+      "name": "흥국생명",
+      "wins": 6,
+      "losses": 8,
+      "setWins": 0,
+      "setLosses": 0,
+      "setRate": 0.857,
+      "rank": 5,
+      "points": 18
+    },
+    {
       "name": "정관장",
       "wins": 6,
       "losses": 7,
       "setWins": 0,
       "setLosses": 0,
       "setRate": 0.724,
-      "rank": 5,
-      "points": 16
-    },
-    {
-      "name": "흥국생명",
-      "wins": 5,
-      "losses": 8,
-      "setWins": 0,
-      "setLosses": 0,
-      "setRate": 0.778,
       "rank": 6,
-      "points": 15
+      "points": 16
     },
     {
       "name": "SOOP",
       "wins": 2,
-      "losses": 11,
+      "losses": 12,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.441,
+      "setRate": 0.432,
       "rank": 7,
       "points": 8
     }
