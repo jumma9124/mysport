@@ -84,13 +84,13 @@
     },
     {
       "name": "GS칼텍스",
-      "wins": 9,
+      "wins": 10,
       "losses": 4,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 1.706,
+      "setRate": 1.882,
       "rank": 2,
-      "points": 26
+      "points": 29
     },
     {
       "name": "IBK기업은행",
@@ -125,10 +125,10 @@
     {
       "name": "정관장",
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.724,
+      "setRate": 0.656,
       "rank": 6,
       "points": 16
     },
