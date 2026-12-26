@@ -74,13 +74,13 @@
   "leagueStandingsWomen": [
     {
       "name": "한국도로공사",
-      "wins": 10,
+      "wins": 11,
       "losses": 4,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 1.737,
+      "setRate": 1.895,
       "rank": 1,
-      "points": 30
+      "points": 33
     },
     {
       "name": "GS칼텍스",
@@ -95,10 +95,10 @@
     {
       "name": "IBK기업은행",
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 1.526,
+      "setRate": 1.318,
       "rank": 3,
       "points": 25
     },
