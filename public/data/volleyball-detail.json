@@ -105,12 +105,12 @@
     {
       "name": "현대건설",
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.875,
+      "setRate": 0.852,
       "rank": 4,
-      "points": 18
+      "points": 19
     },
     {
       "name": "흥국생명",
@@ -134,13 +134,13 @@
     },
     {
       "name": "SOOP",
-      "wins": 2,
+      "wins": 3,
       "losses": 12,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.432,
+      "setRate": 0.487,
       "rank": 7,
-      "points": 8
+      "points": 10
     }
   ],
   "recentMatches": [
