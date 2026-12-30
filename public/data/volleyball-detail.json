@@ -94,13 +94,13 @@
     },
     {
       "name": "IBK기업은행",
-      "wins": 8,
+      "wins": 9,
       "losses": 6,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 1.318,
+      "setRate": 1.391,
       "rank": 3,
-      "points": 25
+      "points": 28
     },
     {
       "name": "현대건설",
@@ -125,10 +125,10 @@
     {
       "name": "정관장",
       "wins": 6,
-      "losses": 8,
+      "losses": 9,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.656,
+      "setRate": 0.629,
       "rank": 6,
       "points": 16
     },
