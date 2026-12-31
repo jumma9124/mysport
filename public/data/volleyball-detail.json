@@ -74,13 +74,13 @@
   "leagueStandingsWomen": [
     {
       "name": "한국도로공사",
-      "wins": 11,
+      "wins": 12,
       "losses": 4,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 1.895,
+      "setRate": 1.857,
       "rank": 1,
-      "points": 33
+      "points": 35
     },
     {
       "name": "GS칼텍스",
@@ -105,12 +105,12 @@
     {
       "name": "현대건설",
       "wins": 6,
-      "losses": 8,
+      "losses": 9,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.852,
+      "setRate": 0.833,
       "rank": 4,
-      "points": 19
+      "points": 20
     },
     {
       "name": "흥국생명",
@@ -145,6 +145,14 @@
   ],
   "recentMatches": [
     {
+      "date": "2026-12-31",
+      "opponent": "우리카드",
+      "venue": "천안유관순체육관",
+      "result": "win",
+      "score": "3-0",
+      "sets": []
+    },
+    {
       "date": "2026-12-26",
       "opponent": "한국전력",
       "venue": "천안유관순체육관",
@@ -158,14 +166,6 @@
       "venue": "천안유관순체육관",
       "result": "loss",
       "score": "1-3",
-      "sets": []
-    },
-    {
-      "date": "2026-12-19",
-      "opponent": "KB손해보험",
-      "venue": "천안유관순체육관",
-      "result": "win",
-      "score": "3-1",
       "sets": []
     }
   ],
