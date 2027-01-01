@@ -85,12 +85,12 @@
     {
       "name": "GS칼텍스",
       "wins": 11,
-      "losses": 4,
+      "losses": 5,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 2.059,
+      "setRate": 1.85,
       "rank": 2,
-      "points": 32
+      "points": 33
     },
     {
       "name": "IBK기업은행",
@@ -134,13 +134,13 @@
     },
     {
       "name": "SOOP",
-      "wins": 3,
+      "wins": 4,
       "losses": 12,
       "setWins": 0,
       "setLosses": 0,
-      "setRate": 0.487,
+      "setRate": 0.537,
       "rank": 7,
-      "points": 10
+      "points": 12
     }
   ],
   "recentMatches": [
